@@ -198,6 +198,14 @@ main {
   padding: 0 1rem;
   font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
 }
+b {
+  font-size: 4cqh;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+a {
+  font-size: 4cqh;
+  text-decoration: none;
+}
 .description {
   text-align: left;
   width: 100%;
@@ -235,6 +243,12 @@ main {
   width: auto;
   object-fit: contain;
 }
+.extra_info {
+  max-width: 30rem;
+  display: flex;
+  align-items: center;
+}
+
 .items_carousel {
   display: none;
   min-width: 0;
